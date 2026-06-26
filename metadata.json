@@ -1,0 +1,6 @@
+{
+  "name": "PDF to Office Converter & Editor",
+  "description": "Chuyển đổi tài liệu PDF sang Word, Excel, PowerPoint và chỉnh sửa trực tiếp trên giao diện",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
